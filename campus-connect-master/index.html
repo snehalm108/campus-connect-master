@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Campus Connect</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Campus Connect</h1>
+    <p class="subtitle">Student Information Management System</p>
+
+    <h2>Register Student</h2>
+
+    <input type="number" id="studentId"
+           placeholder="Student ID (for updating)">
+
+    <input type="text" id="name"
+           placeholder="Enter Student Name">
+
+    <input type="text" id="department"
+           placeholder="Enter Department">
+
+    <input type="number" id="semester"
+           placeholder="Enter Semester">
+
+    <button onclick="addStudent()">Add Student</button>
+    <button onclick="updateStudent()">Update Student</button>
+
+    <h2>Student Records</h2>
+
+    <button onclick="loadStudents()">View Students</button>
+    <div id="students"></div>
+
+    <h2>Courses</h2>
+    <button onclick="loadCourses()">View Courses</button>
+    <div id="courses"></div>
+
+    <h2>Attendance</h2>
+
+    <input type="number" id="attendanceId"
+           placeholder="Enter Student ID">
+
+    <button onclick="loadAttendance()">View Attendance</button>
+    <div id="attendance"></div>
+
+    <h2>Campus Notices</h2>
+
+    <button onclick="loadNotices()">View Notices</button>
+    <div id="notices"></div>
+
+    <p id="message"></p>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
